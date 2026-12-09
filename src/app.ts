@@ -1,6 +1,8 @@
 import express from "express";
 import cors from "cors";
+import { toNodeHandler } from "better-auth/node";
 import { env } from "./config/env.js";
+import { auth } from "./lib/auth.js";
 import apiRouter from "./routes/index.js";
 import { errorHandler, notFound } from "./utils/http.js";
 
@@ -15,6 +17,9 @@ app.use(
     allowedHeaders: ["Content-Type", "Authorization"],
   }),
 );
+
+app.all("/api/auth/*splat", toNodeHandler(auth));
+
 app.use(express.json({ limit: "1mb" }));
 
 app.get("/", (_req, res) => {
