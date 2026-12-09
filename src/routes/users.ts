@@ -33,6 +33,7 @@ router.get("/me", async (req, res) => {
     phone: u!.phone ?? "",
     role: u!.role ?? "customer",
     isBlocked: !!u!.isBlocked,
+    createdAt: u!.createdAt,
   });
 });
 
