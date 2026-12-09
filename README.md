@@ -41,7 +41,7 @@ IMGBB_API_KEY, ADMIN_NAME, ADMIN_EMAIL, ADMIN_PASSWORD
 
 ## Links
 
-- Live API: <server-url>
-- Server repo: <link>
-- Client repo: <link>
-- Live site: <client-url>
+- Live API: <https://salonbook-server-pied.vercel.app>
+- Server repo: <https://github.com/mbhnahid2024-dot/salonbook-server.git>
+- Client repo: <https://github.com/mbhnahid2024-dot/salonbook-client.git>
+- Live site: <https://salonbook-client-xi.vercel.app>
